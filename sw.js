@@ -1,4 +1,4 @@
-const CACHE = "history-bee-v3";
+const CACHE = "history-bee-v4";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 // The HTML shell carries the question bank inline, so it must always be
 // fetched fresh when online -- a stale-while-revalidate cache here means a
